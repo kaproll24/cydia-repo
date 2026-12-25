@@ -3,19 +3,19 @@ Label: My Cydia Repo
 Suite: stable
 Version: 1.0
 Codename: stable
-Date: Tue, 22 Dec 2026 10:34:25 GMT
+Date: Fri, 25 Dec 2026 11:22:37 GMT
 Architectures: iphoneos-arm
 Components: main
 Description: Personal Cydia repository
 MD5Sum:
- 1b5c359b1316217bf997bb5fdb08e5b8 721 Packages
- e20a9cb69c1f3a8838be83f6a9b16056 502 Packages.gz
- d46052c132b8ff81eff069330c2227ac 563 Packages.bz2
+ a7bf68a1e494b2e4bf7a63821af029c1 839 Packages
+ 22db11c5c1921531449f063ad479fcff 521 Packages.gz
+ 3ba10b829febe5b3777e8285874b7180 587 Packages.bz2
 SHA1:
- bd7076d9921aa56630ec8fe712596b24c364a2b1 721 Packages
- 16c9d4101c632c31792c945dbe0c7a42ec1bba93 502 Packages.gz
- 30b0ae5add39b39b2bd8177cc77f78aa58405f1e 563 Packages.bz2
+ 9da0714f7f0fa4311c0dd9145a9aa98b4e2bfa21 839 Packages
+ df953e76e9fb3657ccada4908e8eb0ee8081f82e 521 Packages.gz
+ a7ef5920538b78ec83e08a9dd45d82c20cf37b0d 587 Packages.bz2
 SHA256:
- a2492ac7e0d0f3639e55f6bca86fb4f956688818285363478dffa1002a2997e6 721 Packages
- db257af4a0fea3773a6f0e229f84f5907e90d397886ad1bc798f421ad4127300 502 Packages.gz
- 432af541548824cbb04d45034e4c57962c37c66342ae853e75783553e6380fcd 563 Packages.bz2
+ a6a313788757292c9d846213efb86881e1eac77aa9ec49cb69503f89656d57f5 839 Packages
+ 25aad30c25b61286cd0b77ef1c7681c1a1da63c22977e87ff3328e1629b4a637 521 Packages.gz
+ 74e517be40f9a6244ca11b577cbf7882a848ad2c6b36fe309628b5c4cf61cfe8 587 Packages.bz2

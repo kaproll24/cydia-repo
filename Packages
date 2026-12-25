@@ -1,18 +1,19 @@
 Package: com.bakandaz.volumelift
 Name: VolumeLift
-Version: 0.1.0~beta1
+Version: 0.1.0~beta7
 Architecture: iphoneos-arm
-Depends: firmware (>= 12.0), firmware (<< 13.0)
-Conflicts: com.r333d.eqe, com.r333d.equalizereverywhere
-Description: Experimental PCM playback gain for rootful iOS 12 arm64.
- Adjustable gain (100-160 percent), clipping protection, and render diagnostics.
- This first build targets mediaserverd and needs a Substrate-compatible injector.
+Depends: firmware (>= 12.0), firmware (<< 13.0), com.opa334.ccsupport (>= 1.1)
+Conflicts: com.bakandaz.volumelift.cc, com.bakandaz.volumelift.probe, com.r333d.eqe, com.r333d.equalizereverywhere
+Replaces: com.bakandaz.volumelift.cc
+Description: Integrated live audio gain and native Control Center module for iOS 12.
+ Includes the tested beta5 audio engine, a 1-160 percent live slider,
+ toggle, remembered gain, 100 percent reset and automatic respring.
 Maintainer: VolumeLift
 Author: VolumeLift
 Section: Tweaks
 Filename: debs/VolumeLift_0.1.0-beta1_iphoneos-arm.deb
-Size: 5816
-MD5sum: dd46d932a837f15935c6c9e2938e0cdd
-SHA1: 5fd525b9e7abc87a9777b0ba3e5e5778d40b7992
-SHA256: 1362efa93e24bc777d97bcc796379ba0e9f9d328ca57b1879c066793bd76f4de
+Size: 21366
+MD5sum: 1f1c04bc784fefb1a8c99324d1b6fcd3
+SHA1: 37ba14ffba7a7378a573fb205c09b5546fea8898
+SHA256: b72ecf0b1a30f46fe4af7bae420c89a6f1db5743f072c401c9ddd4a29973bf16
 

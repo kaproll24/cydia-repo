@@ -17,3 +17,7 @@ YENI DEB EKLEME
 
 Depo imzasizdir ve internetten herkese acik olacaktir. VolumeLift deneysel
 bir pakettir; iOS 12 disindaki surumler icin tasarlanmamistir.
+
+GUNCELLEME: VolumeLift 0.1.0 beta7
+Bu arşivde DEB dosyasının adı eski sürümle aynı tutulmuştur; paket içindeki
+Version alanı 0.1.0~beta7 olarak günceldir. CCSupport gereklidir.
